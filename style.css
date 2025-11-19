@@ -1,0 +1,101 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* COMMON */
+
+/*Typography */
+body {
+    font-family: sans-serif;
+}
+
+/*Layout*/
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.g-20 {
+    gap: 20px;
+}
+
+.col {
+    width: calc(100%);
+    margin-bottom: 20px;
+}
+
+/*RESPONSIVE*/
+@media screen and (min-width: 768px) {
+    .col {
+        width: calc(100% / 2 - 20px / 2);
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .col {
+        width: calc(100% / 3 - 40px / 3);
+    }
+}
+
+/*Flex*/
+.flex {
+    display: flex;
+}
+
+.justify-content-center {
+    justify-content: center;
+}
+
+.justify-content-space-between {
+    justify-content: space-between;
+}
+
+.align-items-center {
+    align-items: center;
+}
+
+.wrap {
+    flex-wrap: wrap;
+}
+
+/*Utilities*/
+
+.py-40 {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+/*HEADER*/
+header {
+    height: 80px;
+    background-color: gray;
+    width: 100%;
+    top: 0;
+    left: 0;
+    position: fixed;
+    z-index: 1000;
+}
+
+/*MAIN*/
+main {
+    padding-top: 80px;
+}
+.card {
+    padding: 10px;
+    border: 1px solid grey;
+    border-radius: 5px;
+}
+
+.card-title {
+    font-size: 1.2rem;
+    text-align: center;
+    margin-bottom: 10px;
+}
