@@ -11,8 +11,9 @@ img {
 
 /* COMMON */
 
-/*Typography */ 
-h1, h3 {
+/*Typography */
+h1,
+h3 {
     font-family: 'Edu TAS Beginner', sans-serif;
 }
 
@@ -87,21 +88,30 @@ header {
     left: 0;
     position: fixed;
     z-index: 1000;
+    /* Sfondo intonaco */
+    background-image: url('./img/wall.png');
+    background-size: cover;
+    background-position: center;
 }
 
 /*MAIN*/
 main {
     padding-top: 80px;
+    background-image: url('./img/cork.png');
+    background-size: cover;
+    background-position: center;
+
 }
+
 .card {
     padding: 20px;
-    border: 1px solid grey;
-    border-radius: 5px;
-       display: flex;
+    display: flex;
     flex-direction: column;
-    align-items: center;
+    align-items: flex-start;
     justify-content: center;
-    text-align: center;
+    text-align: left;
+    background-color: white;
+    position: relative;
 }
 
 .card img {
@@ -109,7 +119,23 @@ main {
 }
 
 .card-title {
+    font-family: 'Edu TAS Beginner', sans-serif;
+    font-weight: 700;
     font-size: 1.2rem;
     text-align: center;
     margin-bottom: 10px;
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50px;
+    height: 50px;
+    background-image: url('./img/pin.svg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    z-index: 10;
 }
