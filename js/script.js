@@ -21,7 +21,23 @@ axios.get("https://lanciweb.github.io/demo/api/pictures/")
             // Aggiorna l'immagine
             clone.querySelector("img").src = pic.url;
 
+            // Event listener per aprire overlay cliccando l'immagine
+            clone.querySelector("img").addEventListener("click", () => {
+                overlayImg.src = pic.url;
+                overlay.classList.remove("hidden");
+            });
+
             gallery.appendChild(clone);
         });
     })
     .catch(error => console.error("Errore API:", error));
+
+// Funzionalità overlay
+const overlay = document.getElementById("overlay");
+const overlayImg = document.getElementById("overlay-img");
+const closeBtn = document.getElementById("close-btn");
+
+// Chiudi overlay
+closeBtn.addEventListener("click", () => {
+    overlay.classList.add("hidden");
+});
